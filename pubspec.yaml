@@ -1,0 +1,10 @@
+name: weather_mcp
+description: A MCP server to provide weather data.
+
+environment:
+  sdk: '^3.9.2'
+
+
+dependencies:
+  dart_mcp: ^0.3.3
+  http: ^1.5.0
